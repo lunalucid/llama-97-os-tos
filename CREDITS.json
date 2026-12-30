@@ -1,7 +1,13 @@
 {
-  "Llama3": "Meta Llama 3 is licensed under the Meta Llama 3 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.",
-  "OpenMoji Icons": "All emojis designed by <a target='_blank' href='https://github.com/hfg-gmuend/openmoji'>OpenMoji</a> – the open-source emoji and icon project. License: CC BY-SA 4.0",
-  "Phosphor Icons": "MIT © <a target='_blank' href='https://phosphoricons.com/'>Phosphor Icons</a>",
-  "Ultimate Color Icons": "Creative commons license: Attribution 4.0 International (CC BY 4.0) <a target='_blank' href='http://streamlinehq.com/'>Streamline Vectors</a>",
-  "Iconify": "<a target='_blank' href='https://github.com/iconify/iconify'>Iconify</a> is licensed under the MIT License. Copyright © 2020-2026 Vjacheslav Trushkin."
+  "UI SFX": "Sounds by <a target='_blank' href='https://jdsherbert.itch.io/'>JDSherbert</a>",
+  "Hero Patterns": "LlamaSpace profile background patterns from <a target='_blank' href='https://heropatterns.com/'>Hero Patterns</a> by Steve Schoger\n<a target='_blank' href='https://creativecommons.org/licenses/by/4.0/'>License: CC BY 4.0</a>",
+  "CSS3 Patterns": "LlamaSpace profile background patterns by various authors from <a target='_blank' href='https://projects.verou.me/css3patterns/'>CSS3 Patterns Gallery</a>.\n<a target='_blank' href='https://github.com/LeaVerou/css3patterns?tab=MIT-1-ov-file#'>MIT License</a>",
+  "Super Designer CSS Backgrounds": "LlamaSpace profile background patterns from <a target='_blank' href='https://superdesigner.co/tools/css-backgrounds/'>Super Designer CSS Backgrounds</a> by <a target='_blank' href='https://superdesigner.co/about'>Dilpreet</a>",
+  "OpenMoji Icons": "Icons designed by <a target='_blank' href='https://github.com/hfg-gmuend/openmoji'>OpenMoji</a> – the open-source emoji and icon project. <a target='_blank' href='https://github.com/hfg-gmuend/openmoji?tab=CC-BY-SA-4.0-1-ov-file#'>License: CC BY-SA 4.0</a>",
+  "Phosphor Icons": "Icons by <a target='_blank' href='https://phosphoricons.com/'>Phosphor Icons</a>\n<a target='_blank' href='https://github.com/phosphor-icons/react?tab=MIT-1-ov-file#'>License: MIT</a>",
+  "Ultimate Color Icons": "Icons by <a target='_blank' href='http://streamlinehq.com/'>Streamline Vectors</a>\n<a target='_blank' href='https://creativecommons.org/licenses/by/4.0/'>License: CC BY 4.0</a>",
+  "VSCode Icons": "Icons by <a target='_blank' href='https://github.com/vscode-icons/vscode-icons'>Roberto Huertas</a>\n<a target='_blank' href='https://github.com/vscode-icons/vscode-icons/blob/master/LICENSE'>MIT License</a>",
+  "Flat Color Icons": "Icons by <a target='_blank' href='https://github.com/icons8/flat-Color-icons'>Icons8</a>\n<a target='_blank' href='https://github.com/icons8/flat-Color-icons?tab=License-1-ov-file'>MIT License</a>",
+  "Memory Icons": "Icons by <a target='_blank' href='https://github.com/Pictogrammers/Memory'>Pictogrammers</a>\n<a target='_blank' href='https://github.com/Pictogrammers/Memory?tab=License-1-ov-file'>Apache License 2.0</a>",
+  "Iconify": "<a target='_blank' href='https://github.com/iconify/iconify'>Iconify</a> is licensed under the <a target='_blank' href='https://github.com/iconify/iconify?tab=MIT-1-ov-file#'>MIT License</a>.\nCopyright © 2020-2026 Vjacheslav Trushkin."
 }
