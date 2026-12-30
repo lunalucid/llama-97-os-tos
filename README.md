@@ -27,8 +27,6 @@ Questions about these Terms: use the contact information on [https://alishapenny
 Llama 97 OS is a desktop entertainment application styled as a retro operating system. Depending on the build and features enabled on your device, it may include:
 
 - A local desktop environment, built-in programs, and in-app content
-- An on-device AI assistant (“Clippaca”) powered by locally run language models
-- On-device image generation
 - Steamworks features such as identity, friends, overlay, achievements, rich presence, multiplayer, and Steam Workshop
 - Discord Rich Presence, so optional activity status can appear on your Discord profile
 
