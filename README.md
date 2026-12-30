@@ -32,7 +32,7 @@ Llama 97 OS is a desktop entertainment application styled as a retro operating s
 
 The Service may change over time. Features described as planned (including additional multiplayer and Workshop functionality) may ship later, ship in a different form, or not ship at all.
 
-Llama 97 OS is **not** a general-purpose operating system, antivirus product, or cloud AI provider. It does not replace your real operating system.
+Llama 97 OS is **not** a general-purpose operating system or antivirus product. It does not replace your real operating system.
 
 ---
 
@@ -44,7 +44,7 @@ If you are between 13 and the age of majority where you live, you may use the Se
 
 If you use Steam, Discord, or another third-party platform with the Service, you must also meet that platform’s age and account requirements.
 
-You may not use the Service if you are prohibited from doing so under applicable law, the Steam Subscriber Agreement, Discord’s Terms of Service, or any license that applies to the AI models included with or downloaded by the Service.
+You may not use the Service if you are prohibited from doing so under applicable law, the Steam Subscriber Agreement, Discord’s Terms of Service.
 
 ---
 
@@ -74,59 +74,7 @@ The Service is **not** a Discord bot that joins servers, reads message content, 
 
 ### 4.3 Local data
 
-Preferences, generated files, chat history stored by the app, downloaded model files, and similar data may be kept on your device. Uninstalling the Service or deleting those files may permanently remove them. We are not obligated to back them up.
-
----
-
-## 5. Artificial intelligence features
-
-### 5.1 Local models
-
-Language and image models used by the Service are intended to run **on your device**. Prompts, chat text, and generated images are processed locally unless a future feature clearly says otherwise.
-
-The Service may download model weights and related files from third-party hosts (for example Hugging Face or GitHub) the first time a feature is used. Those downloads are subject to the host’s terms and the model’s own license.
-
-Models currently used or supported include:
-
-| Feature | Model examples | License (see the publisher for the current text) |
-| --- | --- | --- |
-| Chat / Clippaca | Meta Llama 3.2 (and possibly other locally run chat models such as Qwen or Gemma) | [Llama 3.2 Community License](https://www.llama.com/llama3_2/license/) and [Acceptable Use Policy](https://www.llama.com/llama3_2/use-policy/) |
-| Image generation | SDXL Turbo | Stability AI model license ([Hugging Face card](https://huggingface.co/stabilityai/sdxl-turbo)) |
-| Image generation | FLUX.1 Schnell | [Apache License 2.0](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
-
-Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
-
-We may add, replace, or remove models. Third-party licenses control redistribution of weights and, in some cases, commercial use of outputs. If a model’s license is more restrictive than these Terms, the model license controls for that model.
-
-### 5.2 No professional advice; outputs can be wrong
-
-AI outputs can be inaccurate, offensive, biased, incomplete, or invented. They are for entertainment and creative use. They are not legal, medical, financial, or other professional advice. You are responsible for reviewing outputs before you rely on, share, or publish them.
-
-### 5.3 Your prompts and outputs
-
-Subject to the model licenses above, applicable law, and other people’s rights:
-
-- You are responsible for your prompts and for how you use generated text and images
-- You may use outputs you create with the Service for personal, creative, and (where the relevant model license allows) commercial purposes
-- You must not represent AI output as human-created when the context requires disclosure
-- You must not use outputs to infringe copyright, trademark, publicity, or other rights
-
-We do not claim ownership of your original prompts. We also do not claim that any particular output is unique to you. The same or similar output may be produced for other users.
-
-### 5.4 AI acceptable use
-
-You must follow Meta’s Llama Acceptable Use Policy when using Llama-powered features, and you must not use any AI feature in the Service to:
-
-- Violate law, or create or distribute illegal content
-- Exploit, sexualize, or otherwise harm minors, or generate child sexual abuse material (including fictional depictions)
-- Generate non-consensual intimate imagery, or realistic sexual/pornographic imagery of real people
-- Commit fraud, scams, phishing, identity theft, or impersonation intended to deceive
-- Develop or assist with weapons, violent crime, or other clearly harmful criminal activity
-- Attack, probe, or disrupt computer systems you do not own or have permission to test
-- Generate spam, malware, or deceptive political deepfakes intended to mislead
-- Bypass the Service’s safety behavior or a model provider’s use policy
-
-We may refuse, filter, or interrupt generations, and we may suspend access to AI features, when we reasonably believe these rules were broken.
+Saved preferences may be kept on your device. Uninstalling the Service or deleting those files may permanently remove them. We are not obligated to back them up.
 
 ---
 
@@ -185,14 +133,14 @@ Voice, text, or other communications you send through Steam or Discord are also 
 
 ## 8. Acceptable use of the Service
 
-In addition to the AI rules above, you agree not to:
+You agree not to:
 
 - Reverse engineer, decompile, or circumvent technical protections except where allowed by law
 - Redistribute the Steamworks SDK, Steam redistributable binaries, or other Valve materials except as Valve’s SDK license allows
 - Misuse Discord’s API, scrape Discord, or present Discord data in a way Discord’s policies forbid
 - Interfere with other users’ access to the Service
 - Use the Service to violate export controls or sanctions
-- Use our names, logos, or the Llama 97 OS / Clippaca brands in a way that suggests endorsement without permission
+- Use our names, logos, or the Llama 97 OS brands in a way that suggests endorsement without permission
 
 ---
 
