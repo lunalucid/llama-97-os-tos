@@ -3,7 +3,7 @@
 **Llama 97 OS**  
 **Operator:** LunaLucid Studios  
 **Effective date:** September 10, 2026  
-**Last updated:** September 10, 2026
+**Last updated:** December 30, 2026
 
 These Terms of Service (“Terms”) govern your access to and use of Llama 97 OS, including the desktop application, Steam build, Discord integration, Steam Workshop features, multiplayer features, websites, and related services (together, the “Service”).
 
@@ -78,15 +78,15 @@ Saved preferences may be kept on your device. Uninstalling the Service or deleti
 
 ---
 
-## 6. User content and Steam Workshop
+## 5. User content and Steam Workshop
 
 “User Content” means anything you create, upload, publish, or share through the Service, including Workshop items (wallpapers, themes, sounds, packs, and similar), screenshots, names, and text.
 
-### 6.1 Your responsibility
+### 5.1 Your responsibility
 
 You must own User Content or have the rights needed to post it. You must not upload malware, illegal content, or content that infringes someone else’s rights.
 
-### 6.2 License you grant
+### 5.2 License you grant
 
 By submitting User Content (including Steam Workshop items), you grant LunaLucid Studios a non-exclusive, worldwide, royalty-free, sublicensable license to host, reproduce, modify, distribute, and display that content in connection with operating, promoting, and improving the Service.
 
@@ -94,11 +94,11 @@ Workshop items are also subject to Valve’s Steam Workshop terms. Other players
 
 You keep ownership of your User Content. The license lasts for as long as the content remains available through the Service or Steam, and for a reasonable period afterward for backups and legal compliance.
 
-### 6.3 Moderation
+### 5.3 Moderation
 
 We and Valve may remove, hide, or restrict User Content that we reasonably believe violates these Terms, Steam’s rules, law, or other people’s rights. We are not obligated to monitor Workshop or multiplayer content.
 
-### 6.4 Copyright complaints
+### 5.4 Copyright complaints
 
 If you believe content in the Service infringes your copyright, send a notice through [https://alishapenny.com](https://alishapenny.com) with:
 
@@ -113,7 +113,7 @@ If the content lives on Steam Workshop, you should also use [Steam’s copyright
 
 ---
 
-## 7. Multiplayer and online features
+## 6. Multiplayer and online features
 
 When multiplayer or other online features are available, they may use Steam Networking, matchmaking, friends lists, lobbies, relays, or similar Steam APIs.
 
@@ -131,7 +131,7 @@ Voice, text, or other communications you send through Steam or Discord are also 
 
 ---
 
-## 8. Acceptable use of the Service
+## 7. Acceptable use of the Service
 
 You agree not to:
 
@@ -144,7 +144,7 @@ You agree not to:
 
 ---
 
-## 9. Intellectual property
+## 8. Intellectual property
 
 Llama 97 OS, including its software, art, audio, characters, and documentation (other than User Content and third-party materials), is owned by LunaLucid Studios and its licensors.
 
@@ -152,18 +152,15 @@ These Terms do not transfer ownership of the Service to you. We grant you a pers
 
 Third-party components remain the property of their owners. That includes, without limitation:
 
-- Meta Llama materials (Meta Platforms, Inc.)
-- SDXL Turbo (Stability AI)
-- FLUX.1 Schnell (Black Forest Labs) and related encoder/VAE files from their respective publishers
 - Steamworks SDK and Steam branding (Valve Corporation)
 - Discord API, Discord branding, and Rich Presence (Discord Inc.)
 - Open-source libraries listed in the application credits / `CREDITS.json`
 
-Steam, the Steam logo, and Steamworks are trademarks of Valve Corporation. Discord is a trademark of Discord Inc. Llama is a trademark of Meta Platforms, Inc. Use of those marks in the Service is for identification and licensed integration only and does not imply sponsorship beyond what those companies authorize.
+Steam, the Steam logo, and Steamworks are trademarks of Valve Corporation. Discord is a trademark of Discord Inc. Use of those marks in the Service is for identification and licensed integration only and does not imply sponsorship beyond what those companies authorize.
 
 ---
 
-## 10. Privacy
+## 9. Privacy
 
 Our [Privacy Policy](./PRIVACY.md) describes what information the Service processes, how we use it, how long we keep it, and your choices. **If anything in these Terms conflicts with the Privacy Policy on privacy or data-handling questions, the Privacy Policy controls.**
 
@@ -172,22 +169,21 @@ In brief:
 - We do not sell your personal information
 - We do not operate a Discord bot that reads your messages or server member lists
 - Discord integration is optional Rich Presence only; we do not currently use Discord OAuth
-- Local AI chat and image generation are designed to stay on your device
 - Steam and Discord each process their own platform data under their privacy policies
 
 For Discord application verification and similar platform reviews, the public URL of our Privacy Policy is the current privacy disclosure.
 
 ---
 
-## 11. Third-party services
+## 10. Third-party services
 
-The Service may depend on Steam, Discord, Hugging Face, GitHub, and other third parties. Their outages, policy changes, and terms are outside our control. Your use of those services is between you and them.
+The Service may depend on Steam, Discord, GitHub, and other third parties. Their outages, policy changes, and terms are outside our control. Your use of those services is between you and them.
 
 We are not responsible for third-party content, including Workshop items, Steam Community content, Discord profiles, or websites you open from the Service.
 
 ---
 
-## 12. Updates and availability
+## 11. Updates and availability
 
 The Service may auto-update (including through Steam or an in-app updater). Updates may change features or these Terms.
 
@@ -195,17 +191,17 @@ We may modify, suspend, or discontinue any part of the Service. We do not guaran
 
 ---
 
-## 13. Disclaimer of warranties
+## 12. Disclaimer of warranties
 
 THE SERVICE IS PROVIDED “AS IS” AND “AS AVAILABLE.” TO THE MAXIMUM EXTENT PERMITTED BY LAW, LUNALUCID STUDIOS DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
 
-We do not warrant that AI outputs will be accurate, safe, or non-infringing, that Workshop content is safe to download, or that multiplayer will be available.
+We do not warrant that Workshop content is safe to download, or that multiplayer will be available.
 
 Some places do not allow certain warranty disclaimers. In those places, the disclaimer applies to the fullest extent allowed.
 
 ---
 
-## 14. Limitation of liability
+## 13. Limitation of liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY LAW, LUNALUCID STUDIOS AND ITS CONTRIBUTORS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, GOODWILL, OR DEVICE DAMAGE, ARISING FROM THE SERVICE OR THESE TERMS, EVEN IF ADVISED OF THE POSSIBILITY.
 
@@ -215,13 +211,13 @@ These limits do not apply to liability that cannot be limited under applicable l
 
 ---
 
-## 15. Indemnity
+## 14. Indemnity
 
-You will defend and indemnify LunaLucid Studios and its officers, employees, and contractors against claims, damages, and reasonable legal fees arising from: (a) your User Content; (b) your use of AI outputs; (c) your multiplayer or Workshop conduct; or (d) your violation of these Terms or of Steam, Discord, or model-provider terms.
+You will defend and indemnify LunaLucid Studios and its officers, employees, and contractors against claims, damages, and reasonable legal fees arising from: (a) your User Content; (b) your multiplayer or Workshop conduct; or (c) your violation of these Terms or of Steam or Discord terms.
 
 ---
 
-## 16. Termination
+## 15. Termination
 
 You may stop using the Service at any time by uninstalling it.
 
@@ -231,7 +227,7 @@ Sections that by their nature should survive (including intellectual property, d
 
 ---
 
-## 17. Changes to these Terms
+## 16. Changes to these Terms
 
 We may update these Terms. The “Last updated” date will change when we do. Continued use after the updated Terms are posted constitutes acceptance. If you do not agree, stop using the Service.
 
@@ -239,7 +235,7 @@ For Discord application verification and similar platform reviews, the public UR
 
 ---
 
-## 18. Governing law
+## 17. Governing law
 
 These Terms are governed by the laws of the United States, without regard to conflict-of-law rules, except where the law of your place of residence requires otherwise (including mandatory consumer protections).
 
@@ -247,7 +243,7 @@ If a provision is found unenforceable, the rest of the Terms remain in effect.
 
 ---
 
-## 19. Contact
+## 18. Contact
 
 **LunaLucid Studios**  
 [https://alishapenny.com](https://alishapenny.com)  
@@ -255,4 +251,4 @@ If a provision is found unenforceable, the rest of the Terms remain in effect.
 
 Steam support: use the support / discussion links on the Llama 97 OS Steam store page when published.
 
-These Terms are provided so you and platform reviewers (including Discord and Steam) can see how Llama 97 OS is intended to operate. They are not a substitute for the licenses of Meta, Stability AI, Black Forest Labs, Valve, or Discord, which continue to apply to their materials and services.
+These Terms are provided so you and platform reviewers (including Discord and Steam) can see how Llama 97 OS is intended to operate. They are not a substitute for the licenses of Valve, or Discord, which continue to apply to their materials and services.
